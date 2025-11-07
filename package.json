@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^2.0.35",
-    "@ai-sdk/react": "^2.0.51",
+    "@ai-sdk/react": "^2.0.89",
     "@codesandbox/sandpack-react": "^2.20.0",
     "@headlessui/react": "^2.2.7",
     "@icons-pack/react-simple-icons": "^13.7.0",
